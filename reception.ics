@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Reception//Hojaifa and Mohsina//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hojaifa-mohsina-reception-20270129@wedding
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Asia/Dhaka:20270129T130000
+DTEND;TZID=Asia/Dhaka:20270129T160000
+SUMMARY:Hojaifa & Mohsina's Wedding Reception
+LOCATION:Dawat Convention Hall\, Time Square\, 3rd Floor\, Bazar Road\, Naogaon-6500\, Bangladesh
+DESCRIPTION:Wedding Reception for Hojaifa Rafsanjani Saad and Mohsina Binte Harun
+END:VEVENT
+END:VCALENDAR
